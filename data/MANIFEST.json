@@ -68,9 +68,9 @@
     },
     "data/raw/advanced/fpi_2026.json": {
       "source_url": "https://api.collegefootballdata.com/ratings/fpi?year=2026",
-      "snapshot": "2026-11-19",
-      "sha256": "a5eca9cde1c3c8720123b5f3693e5450305626029cb1b67ec70bd3671fd9ecc2",
-      "bytes": 42750
+      "snapshot": "2026-12-04",
+      "sha256": "51891eadfbb04a10378245a576cb886c62fdd7de529fd6e6e5a27bba5229b7ed",
+      "bytes": 42720
     },
     "data/raw/advanced/ppa_games_2014.json": {
       "source_url": "https://api.collegefootballdata.com/ppa/games?year=2014&seasonType=regular",
@@ -129,9 +129,9 @@
     },
     "data/raw/advanced/ppa_games_2026.json": {
       "source_url": "https://api.collegefootballdata.com/ppa/games?year=2026&seasonType=regular",
-      "frozen_through_week": 11,
-      "sha256": "d4b007207e2a764b189d8a6d9d1f9b2775fb5a9e66292c2ab9d1b7a6c80a1100",
-      "bytes": 491422
+      "frozen_through_week": 13,
+      "sha256": "b2f58eeff8c0e87ff860baf2abd018c839ed06077536380373db5c10c0b545d9",
+      "bytes": 588980
     },
     "data/raw/advanced/sp_2014.json": {
       "source_url": "https://api.collegefootballdata.com/ratings/sp?year=2014",
@@ -190,9 +190,9 @@
     },
     "data/raw/advanced/sp_2026.json": {
       "source_url": "https://api.collegefootballdata.com/ratings/sp?year=2026",
-      "snapshot": "2026-11-19",
-      "sha256": "485ee8e3d2b1e2771cec5d215f562fceeaa11ad25b5be3723d6d90e19050c81e",
-      "bytes": 72262
+      "snapshot": "2026-12-04",
+      "sha256": "9bfb2d20d8600f5b854b5ba23d46743b6c85b332240c50f604966c01a90f16e1",
+      "bytes": 72267
     },
     "data/raw/polls/rankings_2014_postseason.json": {
       "source_url": "https://api.collegefootballdata.com/rankings?year=2014&seasonType=postseason",
@@ -221,8 +221,10 @@
     },
     "data/raw/polls/rankings_2016_regular.json": {
       "source_url": "https://api.collegefootballdata.com/rankings?year=2016&seasonType=regular",
-      "sha256": "0faf40bcbf224671e0f13bd79dd9809aae1756abcaeb739e50ec7135548767c6",
-      "bytes": 159029
+      "sha256": "1b0d839a48b85e55ee1c3a7ac3b04b6a864b2a40a5bca43f9dd2b8e75713dc06",
+      "bytes": 159029,
+      "sha256_2026_10_23": "0faf40bcbf224671e0f13bd79dd9809aae1756abcaeb739e50ec7135548767c6",
+      "refrozen": "2026-12-04"
     },
     "data/raw/polls/rankings_2017_postseason.json": {
       "source_url": "https://api.collegefootballdata.com/rankings?year=2017&seasonType=postseason",
@@ -231,8 +233,10 @@
     },
     "data/raw/polls/rankings_2017_regular.json": {
       "source_url": "https://api.collegefootballdata.com/rankings?year=2017&seasonType=regular",
-      "sha256": "0461383fdac3a239eebb3c8d923541a266ebed9aedef128635b38e0655c65533",
-      "bytes": 159387
+      "sha256": "2e42f4bea6379bc83724d6ced207fbdc449a05fe33b4db02bf0046081b04e9d5",
+      "bytes": 159387,
+      "sha256_2026_10_23": "0461383fdac3a239eebb3c8d923541a266ebed9aedef128635b38e0655c65533",
+      "refrozen": "2026-12-04"
     },
     "data/raw/polls/rankings_2018_postseason.json": {
       "source_url": "https://api.collegefootballdata.com/rankings?year=2018&seasonType=postseason",
@@ -241,8 +245,10 @@
     },
     "data/raw/polls/rankings_2018_regular.json": {
       "source_url": "https://api.collegefootballdata.com/rankings?year=2018&seasonType=regular",
-      "sha256": "0ccfed730b753172fe9ecf2848ce0bcc37d91af6d08deb3f72196bc98e721566",
-      "bytes": 159513
+      "sha256": "8f1cf148f0e18b363f371d215b265ff41e02d5319554a0b29e239db1a0845096",
+      "bytes": 159513,
+      "sha256_2026_10_23": "0ccfed730b753172fe9ecf2848ce0bcc37d91af6d08deb3f72196bc98e721566",
+      "refrozen": "2026-12-04"
     },
     "data/raw/polls/rankings_2019_postseason.json": {
       "source_url": "https://api.collegefootballdata.com/rankings?year=2019&seasonType=postseason",
@@ -251,8 +257,10 @@
     },
     "data/raw/polls/rankings_2019_regular.json": {
       "source_url": "https://api.collegefootballdata.com/rankings?year=2019&seasonType=regular",
-      "sha256": "2f912e51194df05a124576f932fd84eac4c0525e14a408d28383159f226c022b",
-      "bytes": 167543
+      "sha256": "b31b2fd46f3483dcc634283eac711eae3a62839fdf861ccaec141d2aeb1c6e05",
+      "bytes": 167543,
+      "sha256_2026_10_23": "2f912e51194df05a124576f932fd84eac4c0525e14a408d28383159f226c022b",
+      "refrozen": "2026-12-04"
     },
     "data/raw/polls/rankings_2020_postseason.json": {
       "source_url": "https://api.collegefootballdata.com/rankings?year=2020&seasonType=postseason",
@@ -271,8 +279,10 @@
     },
     "data/raw/polls/rankings_2021_regular.json": {
       "source_url": "https://api.collegefootballdata.com/rankings?year=2021&seasonType=regular",
-      "sha256": "ccbfd7250e1fac11140220b3cf8307e1849e388be0f37fb23350cc1421acc72f",
-      "bytes": 133862
+      "sha256": "0c48f930cd4cd3808ae3898f67d7a7cfc0dceb0c0751d6b2dc7c708f404102ff",
+      "bytes": 133862,
+      "sha256_2026_10_23": "ccbfd7250e1fac11140220b3cf8307e1849e388be0f37fb23350cc1421acc72f",
+      "refrozen": "2026-12-04"
     },
     "data/raw/polls/rankings_2022_postseason.json": {
       "source_url": "https://api.collegefootballdata.com/rankings?year=2022&seasonType=postseason",
@@ -281,8 +291,10 @@
     },
     "data/raw/polls/rankings_2022_regular.json": {
       "source_url": "https://api.collegefootballdata.com/rankings?year=2022&seasonType=regular",
-      "sha256": "ac262fb73927f74639828a65bc67aa0f50feee2a120b3b0d470754a032dc1937",
-      "bytes": 194911
+      "sha256": "4b1e0824c99e868a3b28089f201c1232bbd081c77871e2904987bc91fcc7442b",
+      "bytes": 194911,
+      "sha256_2026_10_23": "ac262fb73927f74639828a65bc67aa0f50feee2a120b3b0d470754a032dc1937",
+      "refrozen": "2026-12-04"
     },
     "data/raw/polls/rankings_2023_postseason.json": {
       "source_url": "https://api.collegefootballdata.com/rankings?year=2023&seasonType=postseason",
@@ -301,8 +313,10 @@
     },
     "data/raw/polls/rankings_2024_regular.json": {
       "source_url": "https://api.collegefootballdata.com/rankings?year=2024&seasonType=regular",
-      "sha256": "a0f25628ef5664b360fb28d0f43499be67ae6d15c0ec0d893f0ed17786cb9cc6",
-      "bytes": 203663
+      "sha256": "3b23f57b85dfe6ddd6555dba3781b3b3489470a788f12e5cc4464e47bf6f7e6b",
+      "bytes": 203663,
+      "sha256_2026_10_23": "a0f25628ef5664b360fb28d0f43499be67ae6d15c0ec0d893f0ed17786cb9cc6",
+      "refrozen": "2026-12-04"
     },
     "data/raw/polls/rankings_2025_postseason.json": {
       "source_url": "https://api.collegefootballdata.com/rankings?year=2025&seasonType=postseason",
@@ -318,14 +332,14 @@
       "source_url": "https://api.collegefootballdata.com/rankings?year=2026&seasonType=postseason",
       "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "bytes": 2,
-      "pulled_at_utc": "2026-11-19T13:29:58+00:00"
+      "pulled_at_utc": "2026-12-04T20:59:16+00:00"
     },
     "data/raw/polls/rankings_2026_regular.json": {
       "source_url": "https://api.collegefootballdata.com/rankings?year=2026&seasonType=regular",
-      "sha256": "fb53d70e5ec629e2a5041d1ca42865b891bc2f8a112d3ea599488cc7b44ad155",
-      "bytes": 168826,
-      "frozen_through_week": 12,
-      "pulled_at_utc": "2026-11-19T13:29:58+00:00"
+      "sha256": "f16cc7739fad0687217026784271321b81bbca4a381088d6699d07021e568952",
+      "bytes": 186593,
+      "frozen_through_week": 14,
+      "pulled_at_utc": "2026-12-04T20:59:16+00:00"
     },
     "data/raw/postseason/games_2014_postseason.json": {
       "source_url": "https://api.collegefootballdata.com/games?year=2014&seasonType=postseason",
@@ -339,8 +353,10 @@
     },
     "data/raw/postseason/games_2016_postseason.json": {
       "source_url": "https://api.collegefootballdata.com/games?year=2016&seasonType=postseason",
-      "sha256": "857fbff5acf9defbb1b04225ac15dd3150cdf448e74c1991fbeaa62a0b088609",
-      "bytes": 39187
+      "sha256": "b5719b694b125643bc08b21675dbf0c7b367aace9bf6044c170ec30e04a7a8e1",
+      "bytes": 39187,
+      "sha256_2026_10_23": "857fbff5acf9defbb1b04225ac15dd3150cdf448e74c1991fbeaa62a0b088609",
+      "refrozen": "2026-12-04"
     },
     "data/raw/postseason/games_2017_postseason.json": {
       "source_url": "https://api.collegefootballdata.com/games?year=2017&seasonType=postseason",
@@ -349,8 +365,10 @@
     },
     "data/raw/postseason/games_2018_postseason.json": {
       "source_url": "https://api.collegefootballdata.com/games?year=2018&seasonType=postseason",
-      "sha256": "e59d4e939162cf7c7fab94854033e4bc1b5bd3c4469bcea336e490f72e3e0810",
-      "bytes": 37889
+      "sha256": "225c6017215520846361831911991a4b1bc0f64bc0075e3258413492d7d16bca",
+      "bytes": 37889,
+      "sha256_2026_10_23": "e59d4e939162cf7c7fab94854033e4bc1b5bd3c4469bcea336e490f72e3e0810",
+      "refrozen": "2026-12-04"
     },
     "data/raw/postseason/games_2019_postseason.json": {
       "source_url": "https://api.collegefootballdata.com/games?year=2019&seasonType=postseason",
@@ -443,10 +461,10 @@
       "bytes": 174631
     },
     "data/raw/schedules/cfb_schedules_2026.parquet": {
-      "source_url": "https://github.com/sportsdataverse/cfbfastR-data/blob/3fac35652473b024b66172c338e2ce646b63bb6e/schedules/parquet/cfb_schedules_2026.parquet",
-      "sha256": "218f4c8288aa645f7cf8e7dfc678edf15fc17f257f7d5ab95e8239d9ae745813",
-      "bytes": 66051,
-      "pulled_at_utc": "2026-11-19T13:29:58+00:00"
+      "source_url": "https://github.com/sportsdataverse/cfbfastR-data/blob/3269c091ab9ff8f3e01042fa87a2b78c1898367d/schedules/parquet/cfb_schedules_2026.parquet",
+      "sha256": "f8b6e4e590e21553ae9ec98bbf6c124ea256b1b0da0b956d72c3466567fa150c",
+      "bytes": 70952,
+      "pulled_at_utc": "2026-12-04T20:59:16+00:00"
     }
   },
   "refreshes": [
@@ -483,6 +501,27 @@
         10,
         11,
         12
+      ]
+    },
+    {
+      "season": 2026,
+      "pulled_at_utc": "2026-12-04T20:59:16+00:00",
+      "cfbfastR_commit": "3269c091ab9ff8f3e01042fa87a2b78c1898367d",
+      "ap_poll_weeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
       ]
     }
   ]
