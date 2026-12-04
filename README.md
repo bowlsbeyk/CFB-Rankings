@@ -31,6 +31,7 @@ A study of week-to-week AP poll movement, testing whether SEC teams look tougher
 | Report (`REPORT.md`) | Done; revised after outside review |
 | 2026 counterfactual (`results/counterfactual_2026*.json`) | Run; every model fails a plausibility check (`results/base_rates_poll8.json`) |
 | 2026 data re-frozen through week 11 (AP poll 12), 2026-11-19 | Done |
+| 2026 data re-frozen through week 13, end of regular season (AP poll 14), 2026-12-04 | Done; 2014–2025 results unchanged |
 | T5: ranking-independent strength of record (`results/t5_sor.json`) | Done |
 | T6: early polls against the season's outcome (`results/t6_early.json`) | Done |
 | Independent audit of T5/T6, corrections logged | Done |
@@ -62,18 +63,18 @@ The full write-up, with 29 figures covering every step from data to counterfactu
 19. **What survives independent review** (post hoc, 2026-11-19). Three reviewers checked T7–T10: one rebuilt T8 with its own code and matched every number. Their points, reproduced in [`results/t8_verification.json`](results/t8_verification.json): part of the gap is voters anticipating real quality (the SEC teams finish 2.0 SOR places ahead of their matches, the ACC teams 3.6 behind); allowing for how the season ended, SEC +1.9 (CI +0.9 to +2.9), ACC -1.5; with the preseason gap held fixed, SEC +1.8, ACC -1.7; SEC against ACC +3.6, Big Ten +3.3, Big 12 +2.0 (not clear), Pac-12 -0.1; at the last regular-season poll, on our yardstick, +0.8 (not clear), so the season's-end null is about timing and sample size. The premium may partly be a brand-program effect. T8 was about the seventh design aimed at an SEC effect.
 
 20. **Before and since NIL** (post hoc, descriptive, 2026-11-19; 2014–2019 vs 2021–2025, little power). On the field, by results only, the SEC did not decline: strength-of-record top-25 teams per poll 5.2 → 5.9 (the SEC grew from 14 to 16 teams in 2024), regular-season win share against power-conference outsiders 44% → 60% (30 and 25 games). In the polls, the SEC's extra credit grew: the same-record premium +1.8 → +3.4 places (+1.2 → +2.7 allowing for how the season ended), AP minus strength-of-record SEC teams per poll +0.36 → +1.06. None of the era differences is statistically clear. The frozen schedule data hold postseason games for 2023–2025 only (champions Michigan, Ohio State, Indiana), so playoff results are not part of any rating here. [`results/era_check.json`](results/era_check.json).
-21. **2026 "ranked wins"** (descriptive, through week 11). SEC teams have played 71 games against opponents ranked on game day (Big Ten 45, Big 12 41, ACC 28) and won 31; 13 of those wins came against teams now outside the strength-of-record top 25 (Big Ten 5, Big 12 5, ACC 5 of 5). Examples: Texas A&M (AP #9 on game day, now 79th by strength of record), Mississippi State (#16–24, now 73rd), Missouri (#13–25, now 31st). [`results/ranked_wins_2026.csv`](results/ranked_wins_2026.csv).
+21. **2026 "ranked wins"** (descriptive, through the end of the regular season). SEC teams played 83 games against opponents ranked on game day (Big Ten 57, Big 12 51, ACC 37) and won 35, 32 of them against SEC rivals; 15 of those wins came against teams now outside the strength-of-record top 25 (Big Ten 4, Big 12 5, ACC 5 of 5). Examples: Texas A&M (AP #9 on game day, finished 90th by strength of record), Mississippi State (#16–24, finished 69th), Missouri (#13–25, finished 36th). [`results/ranked_wins_2026.csv`](results/ranked_wins_2026.csv).
 
 22. **Postseason records by conference** (descriptive, 2026-11-19; pulled separately because the frozen schedule files hold only 2023–2025 postseasons; no rating uses these games). SEC: 41–28 (59%) in 2014–2019, 36–23 against other power conferences, playoff 9–4; 30–34 (47%) in 2021–2025, 24–25 against other power conferences, playoff 10–10. Big Ten: 30–27 → 39–23 (63%), playoff 2–3 → 13–8. ACC: 31–34 → 23–30. Champions: SEC in 2015, 2017, 2019, 2021 and 2022; Big Ten in 2014, 2023, 2024 and 2025; ACC (Clemson) in 2016 and 2018. Bowl games carry opt-outs and motivation effects, so read them as one more signal, not a clean test. [`results/postseason_by_conference.json`](results/postseason_by_conference.json).
 
-## 2026 so far: who is over- and underrated (exploratory)
+## 2026 regular season: who is over- and underrated (exploratory)
 
-After week 11 (AP poll 12), comparing each team's AP rank with its rank by the season-only rating (this season's schedule-adjusted margins and wins and losses; "by results" below means this rating, not the strength of record used for Miami), and checking that voters have also moved it more (or less) than results usually earn. Not a hypothesis test.
+After week 13, the end of the regular season (AP poll 14, before the conference championship games), comparing each team's AP rank with its rank by the season-only rating (this season's schedule-adjusted margins and wins and losses; "by results" below means this rating, not the strength of record used for Miami), and checking that voters have also moved it more (or less) than results usually earn. Not a hypothesis test.
 
-- **Overrated:** Iowa (AP #13, 18th by results), Kentucky (#17, 23rd).
-- **Underrated:** Ohio State (#16, 11th), LSU (unranked at 6-4, 16th).
-- Six of the eight SEC teams on the board have schedules that look tougher by opponents' AP rank than by opponents' 2026 results.
-- **Miami** (9-1, AP #5) is #3 by strength of record (between #2 and #5 across all 11 settings), #5 by wins and losses and #4 by scoring margin. By opponents' 2026 results its schedule is 22nd toughest of 138 ([`results/schedule_strength_2026.csv`](results/schedule_strength_2026.csv)); by opponents' game-day AP rank it is 59th. Table: [`results/sor_2026.csv`](results/sor_2026.csv); chart: [`fig28`](results/figures/fig28_2026_sor.png).
+- **Overrated:** Arizona (AP #14, 19th by results), Florida (#18, 24th).
+- **Underrated:** Ohio State (#20, 13th), LSU (unranked at 7-5, 16th).
+- Seven of the eight SEC teams in the AP top 25 have schedules that look tougher by opponents' AP rank than by opponents' 2026 results.
+- **Miami** (11-1, AP #4) is #2 by strength of record (between #2 and #5 across all 11 settings), #5 by wins and losses and #4 by scoring margin. By opponents' 2026 results its schedule is 41st toughest of 138 ([`results/schedule_strength_2026.csv`](results/schedule_strength_2026.csv)); by opponents' game-day AP rank it is 72nd. Table: [`results/sor_2026.csv`](results/sor_2026.csv); chart: [`fig28`](results/figures/fig28_2026_sor.png).
 
 Chart: [`results/figures/fig22_2026_over_under.png`](results/figures/fig22_2026_over_under.png). Full table: [`results/rankings_2026.csv`](results/rankings_2026.csv).
 

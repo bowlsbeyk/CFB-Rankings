@@ -386,64 +386,64 @@
   },
   "schedule_inflation_2026_to_date": {
     "SEC": {
-      "mean": 1.0625,
+      "mean": 1.5625,
       "n": 16,
       "team_seasons": 16,
       "ci": [
-        -4.1875,
-        6.25
+        -2.5625,
+        5.4375
       ],
-      "mean_poll_sos_rank": 11.5,
-      "mean_rating_sos_rank": 12.5625
+      "mean_poll_sos_rank": 12.0,
+      "mean_rating_sos_rank": 13.5625
     },
     "ACC": {
-      "mean": -9.882352941176471,
+      "mean": -2.176470588235294,
       "n": 17,
       "team_seasons": 17,
       "ci": [
-        -21.474999999999998,
-        1.1176470588235294
+        -12.829411764705883,
+        7.177941176470587
       ],
-      "mean_poll_sos_rank": 61.76470588235294,
-      "mean_rating_sos_rank": 51.88235294117647
+      "mean_poll_sos_rank": 55.11764705882353,
+      "mean_rating_sos_rank": 52.94117647058823
     },
     "Big Ten": {
-      "mean": -6.388888888888889,
+      "mean": -7.166666666666667,
       "n": 18,
       "team_seasons": 18,
       "ci": [
-        -16.445833333333333,
-        2.7791666666666655
+        -15.777777777777779,
+        0.22499999999999745
       ],
-      "mean_poll_sos_rank": 42.77777777777778,
-      "mean_rating_sos_rank": 36.388888888888886
+      "mean_poll_sos_rank": 39.94444444444444,
+      "mean_rating_sos_rank": 32.77777777777778
     },
     "Big 12": {
-      "mean": -5.625,
+      "mean": -3.5625,
       "n": 16,
       "team_seasons": 16,
       "ci": [
-        -15.5625,
-        5.254687499999996
+        -11.8140625,
+        5.820312499999993
       ],
-      "mean_poll_sos_rank": 48.75,
-      "mean_rating_sos_rank": 43.125
+      "mean_poll_sos_rank": 43.625,
+      "mean_rating_sos_rank": 40.0625
     },
     "Other": {
-      "mean": 14.915492957746478,
+      "mean": 11.661971830985916,
       "n": 71,
       "team_seasons": 71,
       "ci": [
-        10.083450704225353,
-        19.98838028169014
+        7.450352112676057,
+        15.832042253521125
       ],
-      "mean_poll_sos_rank": 85.97183098591549,
-      "mean_rating_sos_rank": 100.88732394366197
+      "mean_poll_sos_rank": 90.35211267605634,
+      "mean_rating_sos_rank": 102.01408450704226
     },
-    "sec_minus_acc": 10.944852941176471,
+    "sec_minus_acc": 3.738970588235294,
     "sec_minus_acc_ci": [
-      -1.1772977941176468,
-      23.972150735294115
+      -6.243658088235293,
+      15.886948529411764
     ],
     "note": "Schedule-strength rank among FBS teams (1 = toughest). inflation = rating rank - poll rank; positive = the poll makes the schedule look tougher than opponents' results do."
   },

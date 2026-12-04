@@ -223,10 +223,10 @@ season,date,team,group,opponent,opp_group,points_for,points_against,won,cfp,cfp_
 2016,2016-12-30,South Alabama,Other,Air Force,Other,21,45,False,False,
 2016,2016-12-31,Florida State,ACC,Michigan,Big Ten,33,32,True,False,
 2016,2016-12-31,Michigan,Big Ten,Florida State,ACC,32,33,False,False,
-2016,2016-12-31,Kentucky,SEC,Georgia Tech,ACC,18,33,False,False,
-2016,2016-12-31,Georgia Tech,ACC,Kentucky,SEC,33,18,True,False,
 2016,2016-12-31,Louisville,ACC,LSU,SEC,9,29,False,False,
 2016,2016-12-31,LSU,SEC,Louisville,ACC,29,9,True,False,
+2016,2016-12-31,Kentucky,SEC,Georgia Tech,ACC,18,33,False,False,
+2016,2016-12-31,Georgia Tech,ACC,Kentucky,SEC,33,18,True,False,
 2016,2016-12-31,Alabama,SEC,Washington,Pac-12,24,7,True,True,semifinal
 2016,2016-12-31,Washington,Pac-12,Alabama,SEC,7,24,False,True,semifinal
 2016,2017-01-01,Clemson,ACC,Ohio State,Big Ten,31,0,True,True,semifinal
@@ -365,10 +365,10 @@ season,date,team,group,opponent,opp_group,points_for,points_against,won,cfp,cfp_
 2018,2018-12-28,West Virginia,Big 12,Syracuse,ACC,18,34,False,False,
 2018,2018-12-29,Washington State,Pac-12,Iowa State,Big 12,28,26,True,False,
 2018,2018-12-29,Iowa State,Big 12,Washington State,Pac-12,26,28,False,False,
-2018,2018-12-29,Virginia,ACC,South Carolina,SEC,28,0,True,False,
-2018,2018-12-29,South Carolina,SEC,Virginia,ACC,0,28,False,False,
 2018,2018-12-29,Michigan,Big Ten,Florida,SEC,15,41,False,False,
 2018,2018-12-29,Florida,SEC,Michigan,Big Ten,41,15,True,False,
+2018,2018-12-29,Virginia,ACC,South Carolina,SEC,28,0,True,False,
+2018,2018-12-29,South Carolina,SEC,Virginia,ACC,0,28,False,False,
 2018,2018-12-29,Nevada,Other,Arkansas State,Other,16,13,True,False,
 2018,2018-12-29,Arkansas State,Other,Nevada,Other,13,16,False,False,
 2018,2018-12-29,Clemson,ACC,Notre Dame,Notre Dame,30,3,True,True,semifinal
@@ -389,10 +389,10 @@ season,date,team,group,opponent,opp_group,points_for,points_against,won,cfp,cfp_
 2018,2019-01-01,NC State,ACC,Texas A&M,SEC,13,52,False,False,
 2018,2019-01-01,Iowa,Big Ten,Mississippi State,SEC,27,22,True,False,
 2018,2019-01-01,Mississippi State,SEC,Iowa,Big Ten,22,27,False,False,
-2018,2019-01-01,Penn State,Big Ten,Kentucky,SEC,24,27,False,False,
-2018,2019-01-01,Kentucky,SEC,Penn State,Big Ten,27,24,True,False,
 2018,2019-01-01,UCF,Other,LSU,SEC,32,40,False,False,
 2018,2019-01-01,LSU,SEC,UCF,Other,40,32,True,False,
+2018,2019-01-01,Penn State,Big Ten,Kentucky,SEC,24,27,False,False,
+2018,2019-01-01,Kentucky,SEC,Penn State,Big Ten,27,24,True,False,
 2018,2019-01-01,Ohio State,Big Ten,Washington,Pac-12,28,23,True,False,
 2018,2019-01-01,Washington,Pac-12,Ohio State,Big Ten,23,28,False,False,
 2018,2019-01-02,Georgia,SEC,Texas,Big 12,21,28,False,False,

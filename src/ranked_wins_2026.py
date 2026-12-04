@@ -20,8 +20,8 @@ RES = ROOT / "results"
 
 
 def main():
-    last = int(json.loads((RES / "post_numbers.json").read_text())["miami_2026"]["after_week"])
     wk = pd.read_csv(RES / "sor_weekly.csv")
+    last = int(wk[wk.season == 2026].week.max())  # last frozen week (post_numbers.json is built after this)
     sor = wk[(wk.season == 2026) & (wk.week == last)].set_index("team")  # every FBS team
     ap_now = pd.read_csv(RES / "sor_2026.csv").set_index("team").ap_rank
     polls = {}

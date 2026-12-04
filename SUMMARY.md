@@ -11,7 +11,7 @@ Kyle Bowlsbey, a Miami fan, went in believing two things:
 
 ## How it was tested
 
-- **Seasons:** AP polls for 2014–2025, leaving out 2020 (11 seasons), plus a descriptive look at 2026 through week 11.
+- **Seasons:** AP polls for 2014–2025, leaving out 2020 (11 seasons), plus a descriptive look at 2026 through the end of its regular season (week 13).
 - **Yardsticks:** built only from that season's scores and schedules. They use no polls, no preseason information and no team names.
   - **Strength of record** ranks teams: how likely a typical top-25 team would be to post this record or better against this schedule. It grades résumés, not raw strength.
   - **A season-only rating** (schedule-adjusted scoring margins and wins and losses) is used for schedules, poll places and the "good loss" check.
@@ -34,36 +34,36 @@ These two get mixed up constantly, and the difference drives everything in this 
 - **Why record wins:** teams barely control their schedule, but they control the results. Playing eight ranked teams and losing four is not a better résumé than playing two and winning both, unless the record against that schedule says so.
 - **"Ranked" is not a measure of opponents.** Here opponents are judged by how they have actually played this season, not by their poll rank on game day.
 
-2026 after week 11 ([`results/sor_weekly.csv`](results/sor_weekly.csv), [`results/schedule_strength_2026.csv`](results/schedule_strength_2026.csv); ranks among 138 FBS teams, 1 = toughest schedule or best record):
+2026 after week 13, the end of the regular season ([`results/sor_weekly.csv`](results/sor_weekly.csv), [`results/schedule_strength_2026.csv`](results/schedule_strength_2026.csv); ranks among 138 FBS teams, 1 = toughest schedule or best record):
 
   | Team | Record | Schedule rank (by opponents' results) | Strength-of-record rank |
   |---|---|---|---|
-  | Texas | 8-2 | 1 | **6** |
-  | Florida | 6-4 | 3 | **23** |
-  | Ole Miss | 6-4 | 2 | **21** |
-  | Alabama | 8-2 | 5 | **7** |
-  | Georgia | 9-1 | 21 | **4** |
-  | Miami | 9-1 | 22 | **3** |
-  | Utah | 10-0 | 46 | **1** |
-  | UCLA | 10-0 | 56 | **2** |
+  | Texas | 10-2 | 1 | **4** |
+  | Oklahoma | 8-4 | 4 | **21** |
+  | Florida | 8-4 | 5 | **19** |
+  | Ole Miss | 8-4 | 13 | **23** |
+  | Alabama | 9-3 | 22 | **13** |
+  | Georgia | 11-1 | 35 | **3** |
+  | Miami | 11-1 | 41 | **2** |
+  | Utah | 12-0 | 52 | **1** |
 
-- **Tough schedule, middling record:** Florida and Ole Miss have two of the three toughest schedules but rank only 23rd and 21st on record.
-- **Tough schedule, strong record:** Texas has the toughest schedule and is 8–2, so it ranks 6th.
-- **Softer schedule, perfect record:** Utah and UCLA are 10–0 against the 46th and 56th schedules and rank 1st and 2nd.
+- **Tough schedule, middling record:** Oklahoma and Florida have the 4th- and 5th-toughest schedules but went 8–4 and rank only 21st and 19th on record.
+- **Tough schedule, strong record:** Texas has the toughest schedule and went 10–2, so it ranks 4th.
+- **Softer schedule, near-perfect record:** Utah went 12–0 against the 52nd schedule and ranks 1st; Miami went 11–1 against the 41st and ranks 2nd.
 
 ## Hypothesis 1: Miami "played nobody". **Not supported by results.**
 
-After week 11 of 2026 ([`results/sor_2026.csv`](results/sor_2026.csv), [`fig28`](results/figures/fig28_2026_sor.png)). The data were re-frozen on 2026-11-19; the week-8 version of this section is in git history.
+After week 13 of 2026, the end of the regular season and before the conference championship games ([`results/sor_2026.csv`](results/sor_2026.csv), [`fig28`](results/figures/fig28_2026_sor.png)). The data were re-frozen on 2026-12-04; the week-8 and week-11 versions of this section are in git history.
 
 - **Ranking:**
-  - Miami is 9–1 (its loss: 31–24 at Notre Dame in week 10), AP #5 and **#3 by strength of record**, between #2 and #5 across all 11 settings.
-  - Ahead of it by strength of record: Utah (10–0) and UCLA (10–0).
+  - Miami is 11–1 (its loss: 31–24 at Notre Dame in week 10), AP #4 and **#2 by strength of record**, between #2 and #5 across all 11 settings.
+  - Ahead of it by strength of record: Utah (12–0).
   - Miami is #5 by wins and losses and #4 by scoring margin.
-- **Schedule by results:** counted by how its opponents have actually played in 2026, Miami's schedule is **22nd toughest of 138**.
-- **Schedule by game-day poll:** counted by opponents' AP rank on game day, it is 59th. The game-day poll undersells Miami's schedule by 37 places.
-- **Best win:** 33–20 at Wake Forest in week 3. Wake Forest was unranked then. It is now 9–1, AP #10 and #8 by strength of record, and its only loss is to Miami.
+- **Schedule by results:** counted by how its opponents have actually played in 2026, Miami's schedule is **41st toughest of 138**.
+- **Schedule by game-day poll:** counted by opponents' AP rank on game day, it is 72nd. The game-day poll undersells Miami's schedule by 31 places.
+- **Best win:** 33–20 at Wake Forest in week 3. Wake Forest was unranked then. It finished the regular season 11–1, AP #7 and #7 by strength of record, and its only loss is to Miami.
 
-One season and eleven weeks of games: this part is descriptive, not a test.
+One season of games: this part is descriptive, not a test.
 
 ## Hypothesis 2: rankings make SEC schedules look hard. **Partly supported: during the season, SEC teams are ranked about two places above teams with the same record so far, and ACC teams about one and a half to two and a half below. Part of the gap is voters anticipating real quality.**
 
@@ -195,10 +195,10 @@ Three independent reviewers checked these results before publication. One rebuil
 - **On the regular-season field, no decline:** 5.2 → 5.9 SEC teams per poll in the results top 25 (the SEC grew from 14 to 16 teams in 2024). Regular-season win share against power-conference outsiders went 44% → 60%, over only 30 and 25 games.
 - **Why the regular season can hide it:** SEC teams mostly play each other, so their results largely cancel within the conference. The postseason is where they meet everyone else.
 
-**2026 "ranked wins"** ([`results/ranked_wins_2026.csv`](results/ranked_wins_2026.csv), through week 11):
-- **Volume:** SEC teams have faced an opponent ranked on game day 71 times (68 of them SEC rivals, so some games count twice, once for each SEC team) (Big Ten 45, Big 12 41, ACC 28).
-- **Wins:** they won 31, and **13** of those wins came against teams now outside the strength-of-record top 25.
-- **Examples:** Texas A&M was AP #9 on game day and is now 79th by strength of record; Mississippi State (#16–24) is now 73rd; Missouri (#13–25) is now 31st.
+**2026 "ranked wins"** ([`results/ranked_wins_2026.csv`](results/ranked_wins_2026.csv), through the end of the regular season):
+- **Volume:** SEC teams faced an opponent ranked on game day 83 times (79 of them SEC rivals, so some games count twice, once for each SEC team) (Big Ten 57, Big 12 51, ACC 37).
+- **Wins:** they won 35 (32 against SEC rivals), and **15** of those wins came against teams now outside the strength-of-record top 25.
+- **Examples:** Texas A&M was AP #9 on game day and finished 90th by strength of record; Mississippi State (#16–24) finished 69th; Missouri (#13–25) finished 36th.
 - **Not SEC-only:** all 5 of the ACC's ranked wins also came against teams now outside the results top 25. The SEC just has far more of them.
 
 ### The earlier tests
@@ -234,7 +234,7 @@ Three independent reviewers checked these results before publication. One rebuil
   - **Over the Big 12 and Pac-12:** also clear, at +2.06 (CI +1.25 to +2.88) and +1.87 (CI +0.69 to +3.04; 2014–2023).
   - **Over the Big Ten:** not clear (+0.74, CI −0.55 to +2.03). The SEC had more in only 6 of 11 seasons.
   - **Logging:** the ACC comparison was logged in advance as a descriptive figure, not a test; the other three were computed while writing this summary.
-  - **2026 to date:** 8 of the strength-of-record top 25 are SEC teams.
+  - **2026 regular season:** 9 of the strength-of-record top 25 are SEC teams.
 - **The results rating does not overrate the SEC** ([`results/t4_referee.json`](results/t4_referee.json)).
   - **Against power-conference opponents from other conferences:** SEC teams match its predictions (−0.2 points a game, CI −3.1 to +2.6; 86 games).
   - **Against all outside opponents:** SEC teams beat it by 3.3 points a game (CI +1.7 to +5.0). So do the Big Ten (+3.5) and Big 12 (+4.2), so if anything the rating undervalues those three conferences against outsiders. The ACC (+0.1) and Pac-12 (+0.8) show no such gap.
@@ -279,7 +279,7 @@ Three independent reviewers checked these results before publication. One rebuil
 ## Bottom line
 
 - **Same record so far, the SEC team is ranked higher during the season.** About 2.5 places above a team from another power conference with the same losses and strength of record so far, largest against ACC (+3.6) and Big Ten (+3.3) teams, about none against Pac-12 teams. Part of that is voters anticipating real quality, since those SEC teams tend to finish their seasons ahead of their matches. Allowing for how the season ended, about **+1.9** remains; holding the preseason gap fixed, **+1.8**. ACC teams sit about 1.5 to 2.7 places below. The gap shrinks through the season, and in the last polls there are too few pairs to tell. ESPN's and SP+'s rankings rate SEC teams higher than ours, so some of the remaining gap may be our yardstick.
-- **Miami's résumé is backed by its results.** After week 11 it is #3 by strength of record and top 5 in every setting. "Played nobody" is false: by results its schedule is 22nd toughest of 138, while game-day rankings put it 59th.
+- **Miami's résumé is backed by its results.** At the end of the regular season it is #2 by strength of record and top 5 in every setting. "Played nobody" is false: by results its schedule is 41st toughest of 138, while game-day rankings put it 72nd.
 - **Game-day "ranked" opponents oversell SEC schedules, all season long.**
   - **Whole schedules:** about 6 places less tough by opponents' final results than game-day ranks make them look. The sign holds under both calibrations of the rating (+1.6, not clear, or +7.7).
   - **Not SEC-only:** the Pac-12 gets about as much.
@@ -308,7 +308,7 @@ Three independent reviewers checked these results before publication. One rebuil
 - **Many tests.** Many tests were run over the study, so read single intervals with that in mind. The sturdiest findings hold in most seasons and survive the checks:
   - the early-poll surplus (10 of 11 seasons, positive in all 14 checks);
   - the SEC's results-only lead over the ACC (10 of 11 seasons).
-- **2026 is descriptive.** Eleven weeks of games; no test.
+- **2026 is descriptive.** One regular season of games, conference championships not included; no test.
 
 ## Check it yourself
 
@@ -320,7 +320,7 @@ Three independent reviewers checked these results before publication. One rebuil
   - the post-audit corrections, the descriptive additions and the calibration check of 2026-10-31;
   - T7 and T8, and the post hoc checks of T8, of 2026-11-05;
   - the 2026 re-freeze, T9, T10 and the post hoc ESPN check of 2026-11-19.
-- **Strength of record for every FBS team:** [`results/sor_weekly.csv`](results/sor_weekly.csv) covers each week from week 5 on, 2014–2025 (no 2020), plus 2026 after week 11.
+- **Strength of record for every FBS team:** [`results/sor_weekly.csv`](results/sor_weekly.csv) covers each week from week 5 on, 2014–2025 (no 2020), plus 2026 through week 13 (end of regular season).
 - **Rebuild everything:**
   1. `pip install -r requirements.txt`
   2. Set a free `CFBD_API_KEY`.

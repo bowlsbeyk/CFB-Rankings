@@ -1336,44 +1336,44 @@
     }
   },
   "2026": {
-    "week": 11,
-    "ap_poll": 12,
+    "week": 13,
+    "ap_poll": 14,
     "E_SEC": -1.0,
-    "E_ACC": 1.0,
-    "D_ACC": -2.0,
+    "E_ACC": 0.0,
+    "D_ACC": -1.0,
     "rank_among_historical_same_poll (1 = highest, out of n+1)": {
-      "E_SEC": 10,
-      "E_ACC": 2,
-      "D_ACC": 11,
+      "E_SEC": 9,
+      "E_ACC": 5,
+      "D_ACC": 7,
       "n_historical": 11
     },
     "counts": {
       "SEC": {
-        "ap_slots": 7.0,
-        "m_slots": 8.0,
-        "ap_pts": 92.0,
-        "m_pts": 95.0,
+        "ap_slots": 8.0,
+        "m_slots": 9.0,
+        "ap_pts": 99.0,
+        "m_pts": 101.0,
         "members": 16
       },
       "ACC": {
-        "ap_slots": 3.0,
+        "ap_slots": 2.0,
         "m_slots": 2.0,
-        "ap_pts": 42.0,
-        "m_pts": 41.0,
+        "ap_pts": 41.0,
+        "m_pts": 43.0,
         "members": 17
       },
       "Big Ten": {
-        "ap_slots": 6.0,
+        "ap_slots": 7.0,
         "m_slots": 6.0,
-        "ap_pts": 85.0,
-        "m_pts": 79.0,
+        "ap_pts": 74.0,
+        "m_pts": 62.0,
         "members": 18
       },
       "Big 12": {
         "ap_slots": 5.0,
         "m_slots": 4.0,
-        "ap_pts": 66.0,
-        "m_pts": 59.0,
+        "ap_pts": 81.0,
+        "m_pts": 74.0,
         "members": 16
       },
       "Notre Dame": {
@@ -1384,10 +1384,10 @@
         "members": 1
       },
       "Other": {
-        "ap_slots": 3.0,
-        "m_slots": 4.0,
-        "ap_pts": 17.0,
-        "m_pts": 30.0,
+        "ap_slots": 2.0,
+        "m_slots": 3.0,
+        "ap_pts": 7.0,
+        "m_pts": 24.0,
         "members": 70
       }
     }

@@ -446,10 +446,10 @@
       }
     }
   },
-  "2026_snapshot_2026-11-19": {
-    "spearman_SOR_vs_ESPN_all_FBS": 0.9187675070028012,
-    "spearman_margin_vs_SP+_all_FBS": 0.9345846848937212,
+  "2026_snapshot_2026-12-04": {
+    "spearman_SOR_vs_ESPN_all_FBS": 0.8963709677419355,
+    "spearman_margin_vs_SP+_all_FBS": 0.9662196670805582,
     "board_file": "results/t9_2026_board.csv",
-    "timing": "ours after week 11; ESPN and SP+ as published on 2026-11-19 (may include week 12)"
+    "timing": "ours after week 13; ESPN and SP+ as published on 2026-12-04 (may include later games)"
   }
 }
