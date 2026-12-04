@@ -86,7 +86,8 @@ def main():
            for t in ("Miami", "UCLA")},
     }
     u = sor26.loc["UCLA"]
-    n["ucla_2026"] = {"source": "results/sor_2026.csv", "record": u.record, "ap_rank": int(u.ap_rank),
+    n["ucla_2026"] = {"source": "results/sor_2026.csv", "record": u.record,
+                      "ap_rank": None if pd.isna(u.ap_rank) else int(u.ap_rank),
                       "sor_rank": int(u.sor_rank), "sor_rank_range_across_11_settings": [int(u.sor_rank_min), int(u.sor_rank_max)],
                       "colley_rank": int(u.colley_rank)}
 
@@ -345,7 +346,8 @@ def main():
         "after_week": last26,
         **{t: {"record": f"{int(w26.wins[t])}-{int(w26.losses[t])}", "strength_of_record_rank": int(w26.sor_rank[t]),
                "schedule_rank_by_results": int(sched.rating_rank[t]), "schedule_rank_by_gameday_poll": int(sched.poll_rank[t])}
-           for t in ("Texas", "Florida", "Ole Miss", "Alabama", "Georgia", "Miami", "Utah", "UCLA")},
+           for t in sorted(set(w26[w26.sor_rank <= 25].index) | {"Miami", "Florida", "Utah", "UCLA"},
+                           key=lambda t: w26.sor_rank[t])},
     }
     OUT.write_text(json.dumps(n, indent=2) + "\n")
     print(f"Wrote {OUT.relative_to(ROOT)} ({len(n)} blocks)")

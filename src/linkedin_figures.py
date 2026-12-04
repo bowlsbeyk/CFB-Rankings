@@ -400,7 +400,13 @@ def sor_vs_sos(n):
     for t, r in d.iterrows():
         col = HIGHLIGHT if r.group == "SEC" else (SECOND if t == "Miami" else OTHER)
         ax.scatter(r.rating_rank, r.sor_rank, s=55, color=col, edgecolor=SURFACE, linewidth=1.2, zorder=3)
-    for t in ("Texas", "Florida", "Ole Miss", "Alabama", "Georgia", "Miami", "Utah", "UCLA"):
+    # Examples chosen by rule, not by hand: the two toughest schedules among the 25 that sit
+    # outside the top 10 by record, the two best records, the SEC's three best records, and Miami.
+    tough = d[d.sor_rank > 10].sort_values("rating_rank").head(2)
+    best = d.sort_values("sor_rank").head(2)
+    sec3 = d[d.group == "SEC"].sort_values("sor_rank").head(3)
+    labels = list(dict.fromkeys([*tough.index, *best.index, *sec3.index, "Miami"]))
+    for t in labels:
         if t in d.index:
             r = d.loc[t]
             ax.annotate(f"{t} {int(r.wins)}-{int(r.losses)}", (r.rating_rank, r.sor_rank), xytext=(6, -2),
@@ -412,8 +418,17 @@ def sor_vs_sos(n):
     ax.grid(True, color=GRID, lw=0.8)
     ax.set_axisbelow(True)
     fig.text(0.13, 0.705, "Blue: SEC   Orange: Miami   Grey: everyone else", fontsize=8.5, color=INK2)
-    note(fig, "A tough schedule only helps if you win. Florida and Ole Miss have two of the three toughest schedules "
-         "but middling records; Utah and UCLA are 10-0 against softer schedules and rank 1st and 2nd. Descriptive.")
+    def rec(r):
+        return f"{int(r.wins)}-{int(r.losses)}"
+
+    def ordinal(k):
+        return f"{k}{'th' if 10 <= k % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(k % 10, 'th')}"
+    t1, t2 = tough.iloc[0], tough.iloc[1]
+    b1, b2 = best.iloc[0], best.iloc[1]
+    note(fig, f"A tough schedule only helps if you win. {t1.name} ({ordinal(int(t1.rating_rank))}-toughest schedule, "
+         f"{rec(t1)}) and {t2.name} ({ordinal(int(t2.rating_rank))}, {rec(t2)}) sit outside the top 10 by record; "
+         f"{b1.name} ({rec(b1)}, schedule {ordinal(int(b1.rating_rank))}) and {b2.name} ({rec(b2)}, schedule "
+         f"{ordinal(int(b2.rating_rank))}) rank 1st and 2nd. Descriptive.")
     save(fig, "10_sor_vs_sos.png")
 
 

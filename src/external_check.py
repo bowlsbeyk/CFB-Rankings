@@ -94,11 +94,15 @@ def main():
         b = sor26[sor26.ap_rank.notna()][["group", "record", "ap_rank", "sor_rank", "perf_rank"]].join(ext26)
         b = b.sort_values("ap_rank")
         b.to_csv(BOARD)
-        report["2026_snapshot_2026-11-19"] = {
+        manifest = json.loads((ROOT / "data" / "MANIFEST.json").read_text())["files"]
+        snap = manifest["data/raw/advanced/fpi_2026.json"]["snapshot"]
+        last = manifest["data/raw/polls/rankings_2026_regular.json"]["frozen_through_week"] - 1
+        key26 = f"2026_snapshot_{snap}"
+        report[key26] = {
             "spearman_SOR_vs_ESPN_all_FBS": float(spearmanr(*sor26.join(ext26, how="inner")[["sor_rank", "espn_sor"]].dropna().T.values).statistic),
             "spearman_margin_vs_SP+_all_FBS": float(spearmanr(*sor26.join(ext26, how="inner")[["perf_rank", "sp_rank"]].dropna().T.values).statistic),
             "board_file": str(BOARD.relative_to(ROOT)),
-            "timing": "ours after week 11; ESPN and SP+ as published on 2026-11-19 (may include week 12)"}
+            "timing": f"ours after week {last}; ESPN and SP+ as published on {snap} (may include later games)"}
     OUT.write_text(json.dumps(report, indent=2) + "\n")
     print(f"Wrote {OUT.relative_to(ROOT)}")
     for k in ("our_SOR_vs_ESPN_SOR", "our_margin_vs_SP+"):
@@ -108,8 +112,8 @@ def main():
               f"({x['ci95_t'][0]:+.2f} to {x['ci95_t'][1]:+.2f}, {x['seasons_positive']}/11) -> {r['reading']}; "
               f"SEC-ACC {y['mean']:+.2f} ({y['ci95_t'][0]:+.2f} to {y['ci95_t'][1]:+.2f}) -> {r['reading_vs_ACC']}")
         print("   lean by group:", {g: round(v, 2) for g, v in r["lean_by_group_mean"].items()})
-    if "2026_snapshot_2026-11-19" in report:
-        print("2026:", {k: v for k, v in report["2026_snapshot_2026-11-19"].items() if k.startswith("spearman")})
+    for key in (k for k in report if k.startswith("2026_snapshot_")):
+        print("2026:", {k: v for k, v in report[key].items() if k.startswith("spearman")})
 
 
 if __name__ == "__main__":
